@@ -65,10 +65,10 @@ Ogni giocatore sceglie la strada più adatta al proprio personaggio.
 
 ## Chi svela la storia
 
-Da decidere: lo scemo del villaggio, la madre di Maria o tutti e due.
+Ci sono tutti e due: lo scemo del villaggio sa che cosa è successo, la madre sa chi era Maria. Per il finale in cui Maria torna in sé servono entrambi.
 
 - **Lo scemo del villaggio:** in realtà è il classico nerd appassionato di scienze, in particolare di entomologia. I ragni non sono insetti, ma il campo è quello. Se gli avventurieri non ci arrivano da soli, è lui a dipanare tutta la lore. Devono però incontrarlo e dargli corda.
-- **La madre di Maria (proposta):** se è ancora viva nel villaggio, potrebbe essere lei a chiedere aiuto agli avventurieri.
+- **La madre di Maria:** è ancora viva nel villaggio ed è lei a chiedere aiuto agli avventurieri. Ricorda il cane, il padre e la notte della folla.
 
 ## Proposte da valutare
 
@@ -108,7 +108,7 @@ Mariah vuole essere uccisa, ma l’alveare difende la sua regina. Gli abitanti e
 
 ## Da completare
 
-- Chi svela la storia: lo scemo del villaggio, la madre o tutti e due? E che fine ha fatto la madre dopo quella notte?
+- Come ha vissuto la madre nel villaggio dopo quella notte?
 - Quanti anni sono passati? Il sindaco è lo stesso del rituale o un suo erede?
 - I genitori vedono morire i figli o restano dietro la porta? Per ora valgono entrambe le versioni.
 - Che aspetto ha il marchio, se non è quello di *Berserk*?
